@@ -1,0 +1,10 @@
+[package]
+name = "h"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+notify = "8.2.0"
+sha2 = "0.10.9"
+sysinfo = "0.38.0"
+windows = "0.62.2"
